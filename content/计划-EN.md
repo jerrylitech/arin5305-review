@@ -4,7 +4,7 @@
 > Format: 2 hours, **open hard-copy notes** (printed notes allowed; no computer, no network)
 > Your budget: **5–6 h/day × 11 days ≈ 58 h**
 > Materials prepared for you: `notes/` (4 topic notes), `materials/` (all slide PDFs + text versions), `mock/` (mock paper)
-> **Review site**: local `~/Documents/GitHub/0x0addc001/arin5305-review`, live **https://0x0addc001.github.io/arin5305-review/**
+> **Review site**: local `~/Documents/GitHub/jerrylitech/arin5305-review`, live **https://jerrylitech.github.io/arin5305-review/**
 > (structure: Spec = Plan/Overview/Progress; Docs = Cheat sheet/Notes/Slides; Tests = Flashcards/Practice/Timed exam/Mock paper/Self-assessment)
 
 ---
